@@ -1,0 +1,18 @@
+<h1>API Test UI</h1>
+
+<div class="api-block">
+  <button mat-raised-button color="primary" (click)="callHello()" class="btn">Call Hello API</button>
+  <div *ngIf="helloMsg" class="response">Response: {{ helloMsg }}</div>
+</div>
+
+<div class="api-block">
+  <button mat-raised-button color="primary" (click)="callSecond()" class="btn">Call Second API</button>
+  <div *ngIf="secondMsg" class="response">{{ secondMsg }}</div>
+</div>
+
+<div class="api-block">
+  <button mat-raised-button color="primary"  (click)="callThird()" class="btn">Call Third API</button>
+  <div *ngIf="thirdMsg" class="response">{{ thirdMsg }}</div>
+</div>
+
+<router-outlet></router-outlet>

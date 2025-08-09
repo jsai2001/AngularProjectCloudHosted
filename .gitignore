@@ -1,0 +1,5 @@
+/backend/node_modules/*
+/my-angular-app/.angular/*
+/my-angular-app/.vscode/*
+/my-angular-app/node_modules/*
+/my-angular-app/public/*
